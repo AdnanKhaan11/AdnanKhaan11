@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="64" viewBox="0 0 800 64" role="img" aria-label="Building AI systems">
+<rect width="800" height="64" rx="14" fill="#1a1b27"/>
+<rect x="1" y="1" width="798" height="62" rx="13" fill="none" stroke="#7c3aed" stroke-opacity="0.45"/>
+<text x="400" y="42" text-anchor="middle" font-family="'Fira Code',Consolas,monospace" font-size="24" font-weight="600" fill="#00d4ff" opacity="0">Building real-time computer vision systems<animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0.000;0.025;0.225;0.250;1.000"/></text>
+<text x="400" y="42" text-anchor="middle" font-family="'Fira Code',Consolas,monospace" font-size="24" font-weight="600" fill="#a78bfa" opacity="0">Designing LLM agents with memory &amp; evals<animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0.000;0.250;0.275;0.475;0.500;1.000"/></text>
+<text x="400" y="42" text-anchor="middle" font-family="'Fira Code',Consolas,monospace" font-size="24" font-weight="600" fill="#f472b6" opacity="0">Building RAG systems with cited sources<animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0.000;0.500;0.525;0.725;0.750;1.000"/></text>
+<text x="400" y="42" text-anchor="middle" font-family="'Fira Code',Consolas,monospace" font-size="24" font-weight="600" fill="#34d399" opacity="0">Turning models into deployed products<animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0.000;0.750;0.775;0.975;1.000"/></text>
+</svg>
